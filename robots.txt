@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabhack.github.io/turing-picks/sitemap.xml
