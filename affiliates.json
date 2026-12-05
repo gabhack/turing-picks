@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 17:45",
+  "updated_at": "2026-12-05 17:47",
   "storefront_primary_url": "https://turingagentes.com/picks",
   "storefront_backup_url": "https://gabhack.github.io/turing-picks/",
   "tags": {
@@ -15,22 +15,22 @@
     "temu_ref": ""
   },
   "meli_co_direct_links": {
-    "01": "https://meli.la/13eX9vb",
+    "01": "https://meli.la/33oJkwy",
     "02": "https://meli.la/2DpCewa",
     "03": "https://meli.la/29ekqoL",
     "04": "https://meli.la/2v4r67M",
     "05": "https://meli.la/19u8KDG",
     "06": "https://meli.la/2WEUm7a",
     "07": "https://meli.la/2ocszeA",
-    "08": "https://meli.la/29jqh5N",
+    "08": "https://meli.la/32jNTwi",
     "09": "https://meli.la/1ozHPKi",
     "10": "https://meli.la/12RVEpL",
     "11": "https://meli.la/1UHiHUh",
-    "12": "https://meli.la/1DjC8zY",
+    "12": "https://meli.la/2B3Z8Sx",
     "13": "https://meli.la/1i5Tp4i",
     "14": "https://meli.la/1Jka1wA",
-    "15": "https://meli.la/236reHw",
-    "16": "https://meli.la/2Rr6h7x",
+    "15": "https://meli.la/2iJQcVG",
+    "16": "https://meli.la/2dMo5RT",
     "17": "https://meli.la/33ycZqh",
     "18": "https://meli.la/12jLApz",
     "19": "https://meli.la/2PnscdL",
@@ -68,9 +68,9 @@
       "short_url": "https://meli.la/2ocszeA"
     },
     "08": {
-      "title": "Lámpara De Escritorio Led 3 Colores Con Cuello Flexible 360°",
-      "source_url": "https://www.mercadolibre.com.co/lampara-de-escritorio-led-3-colores-con-cuello-flexible-360/p/MCO65728189",
-      "short_url": "https://meli.la/29jqh5N"
+      "title": "Monitor Dahua Led 22 Panel Va, 100 Hz (5ms) Full Hd 16:9 Negro",
+      "source_url": "https://www.mercadolibre.com.co/monitor-dahua-led-22-panel-va-100-hz-5ms-full-hd-169-negro/p/MCO20919023",
+      "short_url": "https://meli.la/32jNTwi"
     },
     "09": {
       "title": "Teclado Keychron V6 Max, Interruptor Banana Gateron Jupiter",
@@ -88,9 +88,9 @@
       "short_url": "https://meli.la/1UHiHUh"
     },
     "12": {
-      "title": "Almohadillas Ahg Cool Gel Compatibles Con Anker Soundcore Sp Negro",
-      "source_url": "https://www.mercadolibre.com.co/ahg-premium-cool-gel-space-q45-auriculares-ear-core-q45-para/p/MCO2060598503",
-      "short_url": "https://meli.la/1DjC8zY"
+      "title": "Auriculares Soundcore Space Q45 Anc Inalámbricos Negro",
+      "source_url": "https://www.mercadolibre.com.co/auriculares-para-jugadores-soundcore-by-anker-q45-con-cancel/p/MCO2089037119",
+      "short_url": "https://meli.la/2B3Z8Sx"
     },
     "13": {
       "title": "Auriculares Bluetooth Shokz Sports Openrun Pro2 S820 Color Plata",
@@ -116,6 +116,21 @@
       "title": "Barras De Luz Gaming Govee H6047 Rgbic Con Controlador",
       "source_url": "https://www.mercadolibre.com.co/barras-de-luz-gaming-govee-h6047-rgbic-con-controlador/p/MCO48793101",
       "short_url": "https://meli.la/2PnscdL"
+    },
+    "01": {
+      "title": "Organizador De Llaves Orbitkey De Cuero Negro Duradero Que S",
+      "source_url": "https://www.mercadolibre.com.co/organizador-de-llaves-de-piel-premium-orbitkey/p/MCO2129052002",
+      "short_url": "https://meli.la/33oJkwy"
+    },
+    "15": {
+      "title": "Hub Usb-c Anker 332 (5 En 1) Con Pantalla Hdmi De 4k, 5 Gbps A8355011",
+      "source_url": "https://www.mercadolibre.com.co/hub-usb-c-anker-332-5-en-1-con-pantalla-hdmi-de-4k-5-gbps-a8355011/p/MCO35915569",
+      "short_url": "https://meli.la/2iJQcVG"
+    },
+    "16": {
+      "title": "Soplador De Alta Potencia Pistola Mini Jet Turbo Led Color Negro",
+      "source_url": "https://www.mercadolibre.com.co/soplador-de-alta-potencia-pistola-mini-jet-turbo-led-color-negro/p/MCO45159413",
+      "short_url": "https://meli.la/2dMo5RT"
     }
   }
 }
