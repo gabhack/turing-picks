@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-05 17:45",
   "storefront_primary_url": "https://turingagentes.com/picks",
   "storefront_backup_url": "https://gabhack.github.io/turing-picks/",
   "tags": {
@@ -16,24 +16,106 @@
   },
   "meli_co_direct_links": {
     "01": "https://meli.la/13eX9vb",
-    "02": "https://meli.la/2hLijbj",
-    "03": "https://meli.la/2GR9GvU",
-    "04": "https://meli.la/29RL3AY",
-    "05": "https://meli.la/2L5c5ac",
-    "06": "https://meli.la/1d9kEmM",
-    "07": "https://meli.la/26nct4t",
-    "08": "https://meli.la/1opaYER",
-    "09": "https://meli.la/2HCi59d",
-    "10": "https://meli.la/1tYHRJm",
-    "11": "https://meli.la/1AUER5Z",
-    "12": "https://meli.la/2SPJfig",
-    "13": "https://meli.la/2u95UPT",
-    "14": "https://meli.la/1dZ3s7a",
+    "02": "https://meli.la/2DpCewa",
+    "03": "https://meli.la/29ekqoL",
+    "04": "https://meli.la/2v4r67M",
+    "05": "https://meli.la/19u8KDG",
+    "06": "https://meli.la/2WEUm7a",
+    "07": "https://meli.la/2ocszeA",
+    "08": "https://meli.la/29jqh5N",
+    "09": "https://meli.la/1ozHPKi",
+    "10": "https://meli.la/12RVEpL",
+    "11": "https://meli.la/1UHiHUh",
+    "12": "https://meli.la/1DjC8zY",
+    "13": "https://meli.la/1i5Tp4i",
+    "14": "https://meli.la/1Jka1wA",
     "15": "https://meli.la/236reHw",
     "16": "https://meli.la/2Rr6h7x",
-    "17": "https://meli.la/2MvQjZd",
-    "18": "https://meli.la/2Yete8N",
-    "19": "https://meli.la/1HrGZV7",
+    "17": "https://meli.la/33ycZqh",
+    "18": "https://meli.la/12jLApz",
+    "19": "https://meli.la/2PnscdL",
     "20": "https://meli.la/2YhQdE3"
+  },
+  "meli_co_product_urls": {
+    "02": {
+      "title": "Power Bank Portátil Anker MagGo 10,000mAh Carga Inalámbrica Ultra Delgada 15W Qi USB-C 30W",
+      "source_url": "https://www.mercadolibre.com.co/power-bank-portatil-anker-maggo-10000mah-carga-inalambrica-ultra-delgada-15w-qi-usb-c-30w-control-de-temperatura-y-funda-antideslizante-para-iphone-1615141312-negro/p/MCO42602171",
+      "short_url": "https://meli.la/2DpCewa"
+    },
+    "03": {
+      "title": "8bitdo Ultimate 2c Controlador Inalámbrico Verde Menta",
+      "source_url": "https://www.mercadolibre.com.co/8bitdo-ultimate-2c-controlador-inalambrico-verde-menta/p/MCO54961872",
+      "short_url": "https://meli.la/29ekqoL"
+    },
+    "04": {
+      "title": "Mouse Bluetooth Logitech Mx Master 3s Grafito Negro",
+      "source_url": "https://www.mercadolibre.com.co/mouse-bluetooth-logitech-mx-master-3s-grafito-negro/p/MCO79578082",
+      "short_url": "https://meli.la/2v4r67M"
+    },
+    "05": {
+      "title": "Cargador Ugreen Nexode Pro 100w Gan X773 5 Puertos Pantalla Gris",
+      "source_url": "https://www.mercadolibre.com.co/cargador-ugreen-nexode-pro-100w-gan-x773-5-puertos-pantalla-gris/p/MCO69003512",
+      "short_url": "https://meli.la/19u8KDG"
+    },
+    "06": {
+      "title": "Billetera Para Celular Moft Magsafe Soporte Sunrise",
+      "source_url": "https://www.mercadolibre.com.co/phone-stand-moft-magsafe-wallet-8-card-rfid/p/MCO2100949337",
+      "short_url": "https://meli.la/2WEUm7a"
+    },
+    "07": {
+      "title": "Destornillador Inalámbrico Xiaomi Destornilladores Gris Color Gris oscuro Frecuencia 50 Hz",
+      "source_url": "https://www.mercadolibre.com.co/destornillador-inalambrico-xiaomi-destornilladores-gris-color-gris-oscuro-frecuencia-50-hz/p/MCO44712471",
+      "short_url": "https://meli.la/2ocszeA"
+    },
+    "08": {
+      "title": "Lámpara De Escritorio Led 3 Colores Con Cuello Flexible 360°",
+      "source_url": "https://www.mercadolibre.com.co/lampara-de-escritorio-led-3-colores-con-cuello-flexible-360/p/MCO65728189",
+      "short_url": "https://meli.la/29jqh5N"
+    },
+    "09": {
+      "title": "Teclado Keychron V6 Max, Interruptor Banana Gateron Jupiter",
+      "source_url": "https://www.mercadolibre.com.co/teclado-mecanico-inalambrico-keychron-v6-max-qmk-de-24-ghz/p/MCO2062763246",
+      "short_url": "https://meli.la/1ozHPKi"
+    },
+    "10": {
+      "title": "Linterna recargable Olight Arkfeld Pro color od verde luz blanco frío 5700k~6700k",
+      "source_url": "https://www.mercadolibre.com.co/linterna-recargable-olight-arkfeld-pro-color-od-verde-luz-blanco-frio-5700k6700k/p/MCO49396503",
+      "short_url": "https://meli.la/12RVEpL"
+    },
+    "11": {
+      "title": "Billetera Tarjetero Automático Pop Up Rfid Anticlonación",
+      "source_url": "https://articulo.mercadolibre.com.co/MCO-2165984186-billetera-tarjetero-automatico-pop-up-rfid-anticlonacion-_JM",
+      "short_url": "https://meli.la/1UHiHUh"
+    },
+    "12": {
+      "title": "Almohadillas Ahg Cool Gel Compatibles Con Anker Soundcore Sp Negro",
+      "source_url": "https://www.mercadolibre.com.co/ahg-premium-cool-gel-space-q45-auriculares-ear-core-q45-para/p/MCO2060598503",
+      "short_url": "https://meli.la/1DjC8zY"
+    },
+    "13": {
+      "title": "Auriculares Bluetooth Shokz Sports Openrun Pro2 S820 Color Plata",
+      "source_url": "https://www.mercadolibre.com.co/auriculares-bluetooth-shokz-sports-openrun-pro2-s820-color-plata/p/MCO45071427",
+      "short_url": "https://meli.la/1i5Tp4i"
+    },
+    "14": {
+      "title": "Apple Airtag de 2da Generacion Localizador de Objetos",
+      "source_url": "https://www.mercadolibre.com.co/apple-airtag-de-2da-generacion-localizador-de-objetos/p/MCO67327206",
+      "short_url": "https://meli.la/1Jka1wA"
+    },
+    "17": {
+      "title": "Soporte Adhesivo Para Portátil Moft Con 2 Ángulos Ajustables",
+      "source_url": "https://www.mercadolibre.com.co/soporte-adhesivo-para-computadora-portatil-moft-elevador-de/p/MCO2041294342",
+      "short_url": "https://meli.la/33ycZqh"
+    },
+    "18": {
+      "title": "Soporte Vertical Para Computadora Portátil Ugreen De Doble R",
+      "source_url": "https://www.mercadolibre.com.co/soporte-vertical-para-computadora-portatil-ugreen-de-doble-r/p/MCO2097319494",
+      "short_url": "https://meli.la/12jLApz"
+    },
+    "19": {
+      "title": "Barras De Luz Gaming Govee H6047 Rgbic Con Controlador",
+      "source_url": "https://www.mercadolibre.com.co/barras-de-luz-gaming-govee-h6047-rgbic-con-controlador/p/MCO48793101",
+      "short_url": "https://meli.la/2PnscdL"
+    }
   }
 }
