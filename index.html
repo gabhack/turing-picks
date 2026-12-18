@@ -271,6 +271,7 @@
   }
   footer a { color: var(--cyan); text-decoration: none; }
 </style>
+<script src="turing-pricing.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -293,6 +294,9 @@
       <span class="shipping-tip" id="shippingTip"></span>
     </div>
     <div class="countries" id="countryBar"></div>
+    <div style="margin:8px 0 10px;text-align:center;">
+      <span data-trm-badge style="display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.35);color:#67e8f9;font-size:11.5px;font-weight:600;"></span>
+    </div>
     <div class="filter-row">
       <input type="search" id="searchInput" class="search" placeholder="🔎 Buscar por # número (ej: 04), marca (Anker, Logitech) o producto...">
       <select id="catSelect" class="cat-select">
@@ -432,8 +436,10 @@ function trackClick(prodNum, storeKey) {
 function setCountry(code) {
   currentCountry = code;
   try { localStorage.setItem('tp_country', code); } catch (e) {}
+  if (window.TuringPricing) window.TuringPricing.setCountry(code, true);
   renderCountries();
   renderProducts();
+  renderOwn();
 }
 
 function renderCountries() {
@@ -515,9 +521,16 @@ function renderProducts() {
   }
 
   grid.innerHTML = items.map(p => {
-    const priceLabel = currentCountry === 'CO'
-      ? `~$${p.price_usd} USD · ${Math.round(p.price_cop/1000)}k COP`
-      : `~USD $${p.price_usd}`;
+    const tp = window.TuringPricing;
+    let priceLabel = `~USD $${p.price_usd}`;
+    if (tp) {
+      const conv = tp.convert(p.price_usd, currentCountry);
+      priceLabel = conv.isUsd
+        ? `~${conv.usdFormatted}`
+        : `~${conv.formatted} (${conv.usdFormatted})`;
+    } else if (currentCountry === 'CO') {
+      priceLabel = `~$${p.price_usd} USD · ${Math.round(p.price_cop/1000)}k COP`;
+    }
 
     let dutyText = '';
     if (currentCountry === 'CO') {
@@ -566,6 +579,16 @@ function renderProducts() {
   }).join('');
 }
 
+function localizeOwnPrice(rawPrice) {
+  const tp = window.TuringPricing;
+  if (!tp || !rawPrice) return rawPrice;
+  return String(rawPrice).replace(/(?:USD\s*)?\$(\d+(?:\.\d{1,2})?)/gi, (m, num) => {
+    const val = Number(num);
+    if (!Number.isFinite(val) || val <= 0) return m;
+    return tp.format(val, { country: currentCountry });
+  });
+}
+
 function renderOwn() {
   document.getElementById('ownGrid').innerHTML = CATALOG.own_digital_products.map(o => `
     <a class="own-card" href="${o.url}" target="_blank" rel="noopener">
@@ -573,7 +596,7 @@ function renderOwn() {
       <strong style="font-size:0.96rem;color:#fff;">${o.title}</strong>
       <span style="font-size:12.5px;color:#9ca3af;">${o.desc}</span>
       <span style="font-size:11px;color:#34d399;">${o.countries}</span>
-      <span class="own-price">${o.price} →</span>
+      <span class="own-price">${localizeOwnPrice(o.price)} →</span>
     </a>
   `).join('');
 }
@@ -591,6 +614,22 @@ renderCountries();
 initFilters();
 renderProducts();
 renderOwn();
+
+if (window.TuringPricing) {
+  let didAutoGeo = false;
+  window.TuringPricing.onChange((st) => {
+    if (!didAutoGeo && st.ready && !localStorage.getItem('tp_country') && !params.get('pais') && !params.get('country')) {
+      didAutoGeo = true;
+      const supported = CATALOG.countries_meta.some((c) => c.code === st.country);
+      if (supported && st.country !== currentCountry) {
+        currentCountry = st.country;
+        renderCountries();
+      }
+    }
+    renderProducts();
+    renderOwn();
+  });
+}
 </script>
 </body>
 </html>
